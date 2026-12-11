@@ -10,6 +10,7 @@ It also provides a helper class `\Securetrading\Ioc\Helper` that applications ca
 
 | Version  | Changes                                |
 | -------- |----------------------------------------|
+| 3.0.4    | PHP 8.1 compatibility revert           |
 | 3.0.3    | PHP 8.2 compatibility revert           |
 | 3.0.2    | PHP 8.4 compatibility                  |
 | 3.0.1    | PHP 8.2 compatibility + phpunit update |
@@ -21,6 +22,7 @@ It also provides a helper class `\Securetrading\Ioc\Helper` that applications ca
 
 | Version  | Changes                        |
 | -------- |--------------------------------|
+| 3.0.4    | PHP 8.1 - 8.2                  |
 | 3.0.3    | PHP 8.2                        |
 | 3.0.2    | PHP 8.4                        |
 | 3.0.1    | PHP 8.2                        |
